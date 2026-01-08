@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Qamar Chicken & Eggs</title>
+  <style>
+    body { font-family: Arial; margin: 0; background:#f9f9f9;}
+    header { background:#ffb703; padding:20px; text-align:center; }
+    section { padding:40px; }
+    .products { display:flex; gap:20px; }
+    .card { background:white; padding:20px; border-radius:8px; width:200px; }
+    footer { background:#333; color:white; padding:20px; text-align:center; }
+    a.button { background:#ffb703; padding:10px 15px; border-radius:5px; color:black; text-decoration:none;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Qamar Chicken & Eggs</h1>
+  <p>Fresh chicken and eggs every day</p>
+</header>
+
+<section>
+  <h2>Our Products</h2>
+  <div class="products">
+    <div class="card">
+      <h3>Fresh Chicken</h3>
+      <p>High quality halal chicken</p>
+    </div>
+    <div class="card">
+      <h3>Fresh Eggs</h3>
+      <p>Organic farm eggs</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Order Now</h2>
+  <p>Order via WhatsApp:</p>
+  <a class="button" href="https://wa.me/90 507 748 94 30">Order on WhatsApp</a>
+</section>
+
+<footer>
+  <p>Contact: +90 507 748 94 30 | turkey</p>
+</footer>
+
+</body>
+</html>
